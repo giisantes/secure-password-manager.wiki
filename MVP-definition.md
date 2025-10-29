@@ -2,10 +2,10 @@ This should be the minimum required for the password manager to be functional, f
 
 //////
 
-Master password authentication to ensure that only the intended user can access the passwords and login details.
+1. Master password authentication to ensure that only the intended user can access the passwords and login details.
 
-The user must be able to enter and retrieve login details into a secure SQL database. 
+2. The user must be able to enter and retrieve login details into a secure SQL database. 
 
-Save user data (passwords) using encryption.
+3. Save user data (passwords) using encryption.
 
-Add, Edit, and Delete entries to allow users to manage their stored credentials.
+4. Add, Edit, and Delete entries to allow users to manage their stored credentials.
